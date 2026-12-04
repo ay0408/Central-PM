@@ -36,6 +36,10 @@ Ultimately, we aim to construct the truly optimized mechanism beyond the PM fram
 For details of our methods and discussion, please see our paper entitled "Central Piecewise Mechanism for Numeric Queries" (https://doi.org/10.1109/TP.2026.3669533) published in IEEE Transactions on Privacy.  
 (cf. [Privacy-Optimized Randomized Response](https://github.com/ay0408/Optimized-RR), [Privacy-Optimized Piecewise Mechanism](https://github.com/ay0408/Generalized-PM))
 
+Errata:  
+・p.16, Eq. (4): $\sum_{j=1}^{m+1} \left( \frac{q}{e^{(m+1-j)\epsilon}} \cdot (R_j(t) - L_j(t)) \right)$ → $\int_{L_1(t)}^{R_1(t)} pdf(z) \mathrm{d}z$   
+・p.16, Eq. (5): $\sum_{j=2}^{m+1} \left( \frac{q}{e^{(m+1-j)\epsilon}} \cdot (R_j(t) - L_j(t)) \right)$ → $\int_{L_2(t)}^{R_2(t)} pdf(z) \mathrm{d}z$
+
 ### Contact
 Akito Yamamoto
 
