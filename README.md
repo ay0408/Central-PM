@@ -17,7 +17,7 @@ The enhanced CPM is "privacy-optimized" under the condition that a value in a ra
 
 Ultimately, we aim to construct the truly optimized mechanism beyond the PM framework, using this study as a base point. In particular, the continuous pursuit of (bounded and unbiased) mechanisms superior to the CPM for a single numeric query will also be essential. 
 
-## Regarding the value of $m$
+## Regarding the Value of $m$
 In this study, we suppose that $m < \frac{r}{\Delta f} \leq m+1$ holds. However, the value of $m$ (associated with the number of steps) may be flexibly changed. For example, if you want to reduce the output range, you can use a smaller value for $m$; if you want to reduce the expected noise amount, you can (generally) use a larger value. You should select the value that best suits your preferences.
 
 ## Future Directions
